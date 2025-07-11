@@ -1,0 +1,37 @@
+Welcome to the bybit-wallet-support
+
+### 📌 Is your request related to a wallet issue or transaction problem? Please describe it clearly.
+
+Provide a clear and concise explanation of the issue you're facing.
+
+> Example: “My withdrawal is stuck for over 2 hours with no transaction hash. I’ve checked the gas fees and network status.”
+
+---
+
+### 💡 Describe the solution or help you’re expecting
+
+What do you want Bybit Support to do?
+
+> Example: “Please help release the transaction or check if it’s stuck in security review.”
+
+---
+
+### 🔑 Account/Wallet Details (Do NOT include sensitive keys)
+
+- **Bybit UID (User ID)**: `your Bybit user ID`
+- **Wallet Type**: `Custodial / Web3 / MPC Wallet`
+- **Network**: `e.g., TRC20, ERC20, BSC`
+- **Transaction ID**: (If available)
+- **Date/Time of Issue**: `e.g., July 11, 2025 - 4:30 PM UTC`
+
+---
+
+### 📷 Screenshots (Optional but recommended)
+
+Attach a screenshot of your wallet page, transaction status, or error (hide sensitive info).
+
+---
+
+### ✅ Additional Notes (if any)
+
+Include any extra details that can help resolve your case faster.
